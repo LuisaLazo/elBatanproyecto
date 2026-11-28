@@ -6,6 +6,15 @@ Repositorio del proyecto académico **EL BATÁN S.A.C.**, desarrollado para los 
 
 El sistema tiene como objetivo digitalizar y mejorar la gestión de pedidos, productos, clientes y servicio de delivery del restaurante, permitiendo una administración más organizada y eficiente.
 
+## Documentación final de El Batán S.A.C.
+
+[Consultar el informe final de Análisis y Diseño de Sistemas (PDF)](docs/ElBatan-ProyectoFinal.pdf)
+
+El informe reúne el trabajo de las unidades 1 y 2 sobre el Sistema Integral de Gestión de El Batán S.A.C. Presenta el caso de la empresa, los requisitos de pedidos, delivery, pagos, inventario y compras, los diagramas de arquitectura C1 a C3, los modelos de dominio y de datos, y la auditoría de consistencia del diseño.
+
+Para esta fase, el informe adopta una arquitectura en capas de presentación, lógica de negocio y acceso a datos, con la separación `Controller` → `Service` → `Repository`. La operación sin conexión, las alertas predictivas de inventario, la auditoría de cambios de medio de pago y el monitor de cocina figuran como capacidades objetivo. Las instrucciones de ejecución que siguen corresponden a Cocina UPeU.
+
+
 2. Tecnologías utilizadas
 
 BACKEND
